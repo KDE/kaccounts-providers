@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kaccounts-providers package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaccounts-providers\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-02-16 18:25+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -83,7 +84,7 @@ msgstr "Tālāk"
 #: plugins/owncloud-ui/package/contents/ui/Services.qml:17
 #, kde-format
 msgid "Services"
-msgstr "Servisi"
+msgstr "Pakalpojumi"
 
 #: plugins/nextcloud-ui/package/contents/ui/Services.qml:50
 #: plugins/owncloud-ui/package/contents/ui/Services.qml:52
@@ -97,7 +98,7 @@ msgid ""
 "Unable to connect to ownCloud at the given server URL. Please check the "
 "server URL."
 msgstr ""
-"Neizdodas savienoties ar ownCloud, izmantojot norādīto servera adresi. "
+"Neizdodas savienoties ar „ownCloud“, izmantojot norādīto servera adresi. "
 "Pārbaudiet servera URL."
 
 #: plugins/owncloud-ui/owncloudcontroller.cpp:231
