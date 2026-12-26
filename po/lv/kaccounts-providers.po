@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaccounts-providers\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -66,7 +66,7 @@ msgstr "Integrēt datņu pārvaldniekā"
 #: plugins/nextcloud-ui/package/contents/ui/Server.qml:14
 #, kde-format
 msgid "Nextcloud Login"
-msgstr "„Nextcloud“ ierakstīšanās"
+msgstr "„Nextcloud“ pierakstīšanās"
 
 #: plugins/nextcloud-ui/package/contents/ui/Server.qml:49
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:60
@@ -109,7 +109,7 @@ msgstr "Krātuves integrācija"
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:15
 #, kde-format
 msgid "ownCloud Login"
-msgstr "„ownCloud“ ierakstīšanās"
+msgstr "„ownCloud“ pierakstīšanās"
 
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:48
 #, kde-format
