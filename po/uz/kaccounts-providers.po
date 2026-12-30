@@ -22,7 +22,7 @@ msgid ""
 "Unable to connect to Nextcloud at the given server URL. Please check the "
 "server URL."
 msgstr ""
-"Berilgan server URL manzilida Nextcloudʼga ulanib bölmadi. Iltimos, server "
+"Berilgan server URL manzilida Nextcloudga ulanib bölmadi. Iltimos, server "
 "URL manzilini tekşiring."
 
 #: plugins/nextcloud-ui/nextcloudcontroller.cpp:148
@@ -64,7 +64,7 @@ msgstr "Fayl menejeriga integratsiya qiliş"
 #: plugins/nextcloud-ui/package/contents/ui/Server.qml:14
 #, kde-format
 msgid "Nextcloud Login"
-msgstr "Nextcloudʼga kiriş"
+msgstr "Nextcloudga kiriş"
 
 #: plugins/nextcloud-ui/package/contents/ui/Server.qml:49
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:60
@@ -96,8 +96,8 @@ msgid ""
 "Unable to connect to ownCloud at the given server URL. Please check the "
 "server URL."
 msgstr ""
-"Berilgan server URL manzilida ownCloudʼga ulanib bölmadi. Iltimos, server "
-"URL manzilini tekşiring."
+"Berilgan server URL manzilida ownCloudga ulanib bölmadi. Iltimos, server URL "
+"manzilini tekşiring."
 
 #: plugins/owncloud-ui/owncloudcontroller.cpp:231
 #, kde-format
@@ -107,7 +107,7 @@ msgstr "Saqlovçi integratsiyasi"
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:15
 #, kde-format
 msgid "ownCloud Login"
-msgstr "ownCloudʼga kiriş"
+msgstr "ownCloudga kiriş"
 
 #: plugins/owncloud-ui/package/contents/ui/Server.qml:48
 #, kde-format
